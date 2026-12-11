@@ -278,9 +278,8 @@ GameObject:
   - component: {fileID: 612496630634748155}
   - component: {fileID: 3760749981117450224}
   - component: {fileID: 3578995235521609658}
-  - component: {fileID: 6946761162829721091}
-  - component: {fileID: 3538688616513757818}
   - component: {fileID: 1760842414785339424}
+  - component: {fileID: 8574570033587940763}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -297,8 +296,8 @@ Transform:
   m_GameObject: {fileID: 9074412156945474218}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.08801857, z: -0, w: 0.99611884}
-  m_LocalPosition: {x: -1.62, y: 0.304, z: 12.52}
-  m_LocalScale: {x: 0.2487, y: 0.2487, z: 0.2487}
+  m_LocalPosition: {x: -1.62, y: 1, z: 12.52}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 3138235236819623075}
@@ -361,44 +360,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!136 &6946761162829721091
-CapsuleCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9074412156945474218}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 2
-  m_Radius: 0.5
-  m_Height: 2
-  m_Direction: 1
-  m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &3538688616513757818
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9074412156945474218}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 837feb10124dbf545ac2671916832bf2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerMov
-  UsarGetAxisRaw: 1
-  camara: {fileID: 3261588133528410615}
-  VelocidadMoV: 5
 --- !u!143 &1760842414785339424
 CharacterController:
   m_ObjectHideFlags: 0
@@ -424,3 +385,21 @@ CharacterController:
   m_SkinWidth: 0.08
   m_MinMoveDistance: 0.001
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &8574570033587940763
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9074412156945474218}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 837feb10124dbf545ac2671916832bf2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerMov
+  UsarGetAxisRaw: 1
+  camara: {fileID: 3261588133528410615}
+  VelocidadMoV: 5
+  gravedad: -20
+  velocidadMaximaCaida: -40
+  mostrarDebug: 1
