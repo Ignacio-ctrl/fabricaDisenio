@@ -3,7 +3,152 @@ guid: 6121fb6d524205d42be0f7158a27d30f
 ModelImporter:
   serializedVersion: 24200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 13_ge_
+    second: {fileID: 2100000, guid: aa66111f878ad7c44ac1b355b441b911, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 3DModel_Custom
+    second: {fileID: 2100000, guid: 0e12da3ed33d6dc4c92248b8ff842109, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 3DModel_Custom.001
+    second: {fileID: 2100000, guid: b19ad895db48e7044ae15accc3dc3479, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BASE
+    second: {fileID: 2100000, guid: 3a14b0377e0bedd4a8ef65fc448ba28b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Battery
+    second: {fileID: 2100000, guid: c05c799d2529fde4c95ef304025b2f49, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Black steel
+    second: {fileID: 2100000, guid: a92185d3f5905ae4db747233d7b446fb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Blue metal box
+    second: {fileID: 2100000, guid: 8960470e33bdb3f439989ab58956607c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Carbon Steel
+    second: {fileID: 2100000, guid: e4585b5349845684fb63fa508744f45d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Fence_and_Railing_UDIM.1001
+    second: {fileID: 2100000, guid: a7377a3600c36b841870def0261ec6a1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: General_Straight_Stairs
+    second: {fileID: 2100000, guid: 0786f3a2a85b1f94791e8c54ffaad28d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Long Trash Bag Pile
+    second: {fileID: 2100000, guid: ace7463103f825a4c9828099e0589ce7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material
+    second: {fileID: 2100000, guid: a0f7385fb18ed3a4887c1d929d5f42df, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.001
+    second: {fileID: 2100000, guid: c27ac7a650b0bce4ebb9007f4942de4f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.002
+    second: {fileID: 2100000, guid: b6a5e082013b8b349b280ac94a64f642, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.004
+    second: {fileID: 2100000, guid: d33d64b118455ef4089141dd388e7417, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.005
+    second: {fileID: 2100000, guid: 2b984bbe92ac4ce49a6701207b3180f4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Metal Rusty Enamel Edgewear
+    second: {fileID: 2100000, guid: c16f84231e29c1e4db6f9838c095a2c5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Net_UDIM_001
+    second: {fileID: 2100000, guid: 619be1457ee50814b81fb2007d04ec78, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Outdoor electrical panel
+    second: {fileID: 2100000, guid: 6b62b1bedfae55c4eacd3a5d6e8db401, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Plastic_black
+    second: {fileID: 2100000, guid: d79dbfce3c6082b4ca10569f61b61bf1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Red metal box
+    second: {fileID: 2100000, guid: bc4825041d260344ca31a969af82d0dc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rustic Aged Tarnished Decay Erosion
+    second: {fileID: 2100000, guid: 68aea99027338cc4398a8e1347e1d599, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Sci-Fi_Industrial_Panel
+    second: {fileID: 2100000, guid: 2e7729bb1e688cd469101af55c04463f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Scratched black plastic
+    second: {fileID: 2100000, guid: 95d1a1e59ab16d84ba04aad34aeb0f4b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: base arm
+    second: {fileID: 2100000, guid: 9b6122bca64d3b942881e34e28c34909, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: laser barrel
+    second: {fileID: 2100000, guid: 4fd64c701bb433e45ae4bbb16f51a869, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: metal_trash_can_rust
+    second: {fileID: 2100000, guid: 1931a4a2cedea294296186b99f661985, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: middle arm
+    second: {fileID: 2100000, guid: 77cd7da7fa7513d419dfa3164c47d92d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: small arm
+    second: {fileID: 2100000, guid: c6de613926b43ec4889fa8deb096e5ac, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
